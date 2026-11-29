@@ -44,14 +44,14 @@ export const RECEIPT_PRINT_CSS = `
   html {
     /* Match printer driver: 4 inches = 101.6mm */
     width: 101.6mm;
-    font-size: 9pt;
+    font-size: 10pt;
   }
 
   body {
     width: 101.6mm;
     background: #fff;
     font-family: 'Courier New', Courier, monospace;
-    font-size: 9pt;
+    font-size: 10pt;
     font-weight: 600;
     line-height: 1.4;
     color: #000;
@@ -77,13 +77,13 @@ export const RECEIPT_PRINT_CSS = `
   }
 
   .store-name {
-    font-size: 12pt;
+    font-size: 13pt;
     font-weight: 800;
     letter-spacing: 0.1mm;
   }
 
-  .store-sub  { font-size: 8pt; font-weight: 600; }
-  .store-addr { font-size: 7.5pt;   font-weight: 600; color: #111; }
+  .store-sub  { font-size: 9pt; font-weight: 600; }
+  .store-addr { font-size: 8.5pt;   font-weight: 600; color: #111; }
 
   /* ── Dividers ── */
   .dash {
@@ -102,7 +102,7 @@ export const RECEIPT_PRINT_CSS = `
     display: table;
     width: 100%;
     margin-bottom: 0.5mm;
-    font-size: 9pt;
+    font-size: 10pt;
   }
   .row > * {
     display: table-cell;
@@ -116,7 +116,7 @@ export const RECEIPT_PRINT_CSS = `
   }
 
   .total-row {
-    font-size: 11pt;
+    font-size: 12pt;
     font-weight: 900;
   }
 
@@ -127,14 +127,14 @@ export const RECEIPT_PRINT_CSS = `
 
   .item-name {
     font-weight: 800;
-    font-size: 9pt;
+    font-size: 10pt;
     word-break: break-word;
     white-space: normal;
     line-height: 1.3;
   }
 
   .warranty {
-    font-size: 7.5pt;
+    font-size: 8.5pt;
     font-weight: 600;
     padding-left: 2mm;
     line-height: 1.2;
@@ -142,7 +142,7 @@ export const RECEIPT_PRINT_CSS = `
 
   .item-price {
     padding-left: 2mm;
-    font-size: 9pt;
+    font-size: 10pt;
   }
 
   /* ── Footer ── */
@@ -156,9 +156,9 @@ export const RECEIPT_PRINT_CSS = `
     margin: 1.5mm auto;
   }
 
-  .thank  { font-size: 8pt; font-weight: 600; margin-top: 1.5mm; }
-  .google { font-size: 8pt; font-weight: 800; margin-bottom: 0.8mm; }
-  .power  { font-size: 5.5pt;   font-weight: 600; color: #333; margin-top: 1mm; }
+  .thank  { font-size: 9pt; font-weight: 600; margin-top: 1.5mm; }
+  .google { font-size: 9pt; font-weight: 800; margin-bottom: 0.8mm; }
+  .power  { font-size: 6pt;   font-weight: 600; color: #333; margin-top: 1mm; }
 `;
 
 /**
