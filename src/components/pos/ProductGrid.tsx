@@ -70,6 +70,11 @@ export function ProductGrid({ products, onAddToCart, viewMode, isAdmin }: Produc
                   <h4 className="font-medium text-sm sm:text-base text-slate-900 truncate" title={product.name}>
                     {product.name}
                   </h4>
+                  {product.description && (
+                    <p className="text-xs sm:text-sm text-slate-500 truncate" title={product.description}>
+                      {product.description}
+                    </p>
+                  )}
                   <div className="flex flex-col gap-1 text-xs sm:text-sm text-slate-500 mt-2">
                     <div className="flex items-center gap-2 flex-wrap">
                       <span className="bg-slate-100 px-2 py-0.5 rounded text-xs font-mono">
@@ -171,6 +176,11 @@ export function ProductGrid({ products, onAddToCart, viewMode, isAdmin }: Produc
                 <h4 className="font-medium text-slate-900 text-sm sm:text-base line-clamp-2" title={product.name}>
                   {product.name}
                 </h4>
+                {product.description && (
+                  <p className="text-xs text-slate-500 line-clamp-2" title={product.description}>
+                    {product.description}
+                  </p>
+                )}
                 <p className="text-xs text-slate-500 font-mono">
                   SKU: {product.sku}
                 </p>
